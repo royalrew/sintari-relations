@@ -1,9 +1,6 @@
 name: Memory Nightly Calibration
 
 on:
-  schedule:
-    # Run at 02:15 CET (01:15 UTC)
-    - cron: '15 1 * * *'
   workflow_dispatch: # Allow manual trigger
 
 jobs:
