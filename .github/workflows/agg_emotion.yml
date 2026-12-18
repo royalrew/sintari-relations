@@ -1,8 +1,6 @@
 name: Agg Emotion
 
 on:
-  schedule:
-    - cron: "0 2 * * *"  # dagligen kl 02:00
   workflow_dispatch:
 
 jobs:
